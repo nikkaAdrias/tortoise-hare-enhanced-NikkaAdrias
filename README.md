@@ -15,3 +15,5 @@ The most difficult issue to navigate was making sure the score only changed afte
 - Update scoreboard to track scores when the race winner is determined
 
 ## Pull Request Screenshot
+
+![A screenshot of my pull request on github](<PR Screenshot.png>)
