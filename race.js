@@ -9,12 +9,17 @@
 const startBtn = document.getElementById("startBtn");
 const messageEl = document.getElementById("message");
 const trackEl = document.getElementById("track");
+const tortoiseScoreEl = document.getElementById("tortoiseScore");
+const hareScoreEl = document.getElementById("hareScore");
 
 const TRACK_LENGTH = 70;
 
 let tortoisePosition = 1;
 let harePosition = 1;
 let raceIntervalId = null;
+
+let tortoiseWins = 0;
+let hareWins = 0;
 
 // start the race with a button click
 startBtn.addEventListener("click", startRace);
@@ -129,6 +134,7 @@ function renderTrack() {
 }
 
 renderTrack(); // initial render
+renderScoreboard(); // initial scoreboard
 
 function showResult() {
     if (tortoisePosition >= TRACK_LENGTH && harePosition >= TRACK_LENGTH) {
@@ -138,4 +144,11 @@ function showResult() {
     } else {
         messageEl.textContent = "Hare wins. Yuck.";
     }
+}
+
+// Add a function to display the scoreboard
+
+function renderScoreboard() {
+    tortoiseScoreEl.textContent = "Tortoise: " + tortoiseWins + " wins";
+    hareScoreEl.textContent = "Hare: " + hareWins + " wins";
 }
