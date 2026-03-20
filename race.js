@@ -140,10 +140,14 @@ function showResult() {
     if (tortoisePosition >= TRACK_LENGTH && harePosition >= TRACK_LENGTH) {
         messageEl.textContent = "It's a tie!";
     } else if (tortoisePosition >= TRACK_LENGTH) {
+        tortoiseWins++;
         messageEl.textContent = "TORTOISE WINS!!! YAY!!!";
     } else {
+        hareWins++;
         messageEl.textContent = "Hare wins. Yuck.";
     }
+
+    renderScoreboard();
 }
 
 // Add a function to display the scoreboard
